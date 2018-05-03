@@ -1,0 +1,1 @@
+Please read our detailed paper published in ACM/IFIP/USENIX Middleware 2015: ["UniDrive: Synergize Multiple Consumer Cloud Storage Services"](http://grid.hust.edu.cn/fmliu/UniDrive-Fangming%20Liu-Middleware2015.pdf)
